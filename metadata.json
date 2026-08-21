@@ -1,0 +1,6 @@
+{
+  "name": "Windows XP QEMU Virtual Station & Emulator",
+  "description": "Interactive Windows XP environment, QEMU VM launcher, virtual machine configuration generator, disk image creator, and download suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
